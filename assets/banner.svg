@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="Media Stack — Windows Blueprint">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#060606"/>
+      <stop offset="60%" stop-color="#141211"/>
+      <stop offset="100%" stop-color="#1B1918"/>
+    </linearGradient>
+    <radialGradient id="glow1" cx="18%" cy="48%" r="48%">
+      <stop offset="0%" stop-color="#FF4E43" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#FF4E43" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="88%" cy="55%" r="42%">
+      <stop offset="0%" stop-color="#28D2E7" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#28D2E7" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#FAF7F7" stroke-opacity="0.035" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="320" rx="20" fill="url(#bg)"/>
+  <rect width="1200" height="320" rx="20" fill="url(#grid)"/>
+  <rect width="1200" height="320" rx="20" fill="url(#glow1)"/>
+  <rect width="1200" height="320" rx="20" fill="url(#glow2)"/>
+  <rect x="1" y="1" width="1198" height="318" rx="19" fill="none" stroke="#2D2928" stroke-width="1.5"/>
+
+  <!-- Onyx Brand Mark -->
+  <g transform="translate(88, 76)">
+    <rect x="0" y="0" width="168" height="168" rx="34" fill="#1B1918" stroke="#3F3937" stroke-width="2"/>
+    <circle cx="84" cy="84" r="52" fill="#FF4E43"/>
+    <polygon points="73,61 73,107 111,84" fill="#280B08"/>
+    <circle cx="136" cy="136" r="9" fill="#61DF84" stroke="#1B1918" stroke-width="3"/>
+  </g>
+
+  <!-- Title & Subtitle -->
+  <g transform="translate(296, 128)">
+    <text x="0" y="0" font-family="Segoe UI, system-ui, -apple-system, sans-serif" font-size="60" font-weight="800" fill="#FAF7F7" letter-spacing="-1">Media Stack</text>
+    <text x="2" y="44" font-family="Segoe UI, system-ui, -apple-system, sans-serif" font-size="25" font-weight="600" fill="#FF4E43" letter-spacing="0.3">Windows Blueprint · Onyx Control Panel</text>
+    <text x="2" y="80" font-family="Segoe UI, system-ui, -apple-system, sans-serif" font-size="16" fill="#B2ACAC">7 containerized services · staged auto-wake · 20m auto-sleep · zero dependencies</text>
+  </g>
+
+  <!-- Status Pills -->
+  <g transform="translate(972, 66)">
+    <rect x="0" y="0" width="160" height="32" rx="16" fill="#1B1918" stroke="#2D2928" stroke-width="1.5"/>
+    <circle cx="18" cy="16" r="5" fill="#61DF84"/>
+    <text x="32" y="21" font-family="Segoe UI, system-ui, sans-serif" font-size="13" font-weight="600" fill="#FAF7F7">Jellyfin + Seerr</text>
+
+    <rect x="0" y="44" width="160" height="32" rx="16" fill="#1B1918" stroke="#2D2928" stroke-width="1.5"/>
+    <circle cx="18" cy="60" r="5" fill="#28D2E7"/>
+    <text x="32" y="65" font-family="Segoe UI, system-ui, sans-serif" font-size="13" font-weight="600" fill="#FAF7F7">media-hook :5099</text>
+
+    <rect x="0" y="88" width="160" height="32" rx="16" fill="#1B1918" stroke="#2D2928" stroke-width="1.5"/>
+    <circle cx="18" cy="104" r="5" fill="#FF4E43"/>
+    <text x="32" y="109" font-family="Segoe UI, system-ui, sans-serif" font-size="13" font-weight="600" fill="#FAF7F7">Onyx Panel :5100</text>
+
+    <rect x="0" y="132" width="160" height="32" rx="16" fill="#1B1918" stroke="#2D2928" stroke-width="1.5"/>
+    <circle cx="18" cy="148" r="5" fill="#FFC047"/>
+    <text x="32" y="153" font-family="Segoe UI, system-ui, sans-serif" font-size="13" font-weight="600" fill="#FAF7F7">20m Auto-Sleep</text>
+  </g>
+</svg>
